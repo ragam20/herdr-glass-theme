@@ -2,6 +2,8 @@
 
 Glass is a dark, translucent theme and layout for [Herdr App](https://github.com/herdrdev/herdr-app). Window blur depends on your operating system and compositor.
 
+![Herdr Glass theme preview](docs/ss.png)
+
 ## Install
 
 Open Herdr once, then locate its configuration folder.
